@@ -73,6 +73,9 @@ La scène observée est encore vide : ces éléments et le driver Siemens resten
 
 - Projet Siemens TIA Portal : [`7 Switches to Control Heater.ap17`](./7%20Switches%20to%20Control%20Heater.ap17)
 
+### Auteur 
+**AYOUB NOUAYTI**
+
 ## Licence
 
 Les créations originales de ce dépôt que le titulaire est autorisé à distribuer, notamment le programme et la documentation, sont publiées sous licence MIT (voir [`LICENSE`](./LICENSE)).
